@@ -1,0 +1,10 @@
+{
+  "base_checkpoint": "C:\\underwater_mine_detection\\results\\checkpoints\\fastvit_uxo_rgb_working.pth",
+  "robust_checkpoint": "C:\\underwater_mine_detection\\results\\checkpoints\\fastvit_uxo_rgb_turbidity_robust.pth",
+  "test_accuracy_by_turbidity": {
+    "clean": 100.0,
+    "light_turbidity": 100.0,
+    "moderate_turbidity": 100.0,
+    "heavy_turbidity": 100.0
+  }
+}

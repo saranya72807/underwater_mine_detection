@@ -1,0 +1,98 @@
+{
+  "model_name": "fastvit_t8.apple_in1k",
+  "modality": "aris_polar_png",
+  "split_mode": "recording_held_out",
+  "held_out_recording": "2023-09-21_124735",
+  "counts": {
+    "train": 2044,
+    "val": 361,
+    "unseen_test": 168
+  },
+  "best_val_acc": 100.0,
+  "unseen_test_loss": 1.7588,
+  "unseen_test_acc": 55.36,
+  "per_class_unseen_test": {
+    "100lbs_aircraft_bomb": {
+      "correct": 0,
+      "total": 0,
+      "acc": null
+    },
+    "mortar_shell": {
+      "correct": 0,
+      "total": 0,
+      "acc": null
+    },
+    "incindiary_grenade": {
+      "correct": 93,
+      "total": 168,
+      "acc": 55.36
+    }
+  },
+  "checkpoint": "C:\\underwater_mine_detection\\results\\checkpoints\\fastvit_sonar_heldout_2023-09-21_124735.pth",
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.0668,
+      "train_acc": 98.19,
+      "val_loss": 0.0001,
+      "val_acc": 100.0,
+      "seconds": 217.3
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.0016,
+      "train_acc": 100.0,
+      "val_loss": 0.0001,
+      "val_acc": 100.0,
+      "seconds": 218.3
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.0002,
+      "train_acc": 100.0,
+      "val_loss": 0.0,
+      "val_acc": 100.0,
+      "seconds": 216.8
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.0002,
+      "train_acc": 100.0,
+      "val_loss": 0.0,
+      "val_acc": 100.0,
+      "seconds": 222.7
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.0002,
+      "train_acc": 100.0,
+      "val_loss": 0.0,
+      "val_acc": 100.0,
+      "seconds": 212.2
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.0003,
+      "train_acc": 100.0,
+      "val_loss": 0.0,
+      "val_acc": 100.0,
+      "seconds": 208.7
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.0005,
+      "train_acc": 100.0,
+      "val_loss": 0.0,
+      "val_acc": 100.0,
+      "seconds": 214.1
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.0002,
+      "train_acc": 100.0,
+      "val_loss": 0.0,
+      "val_acc": 100.0,
+      "seconds": 219.2
+    }
+  ]
+}

@@ -1,0 +1,3530 @@
+[
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0059.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0059",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            921.0,
+            360.0,
+            1107.0,
+            792.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.4796875,
+            0.3333333333333333,
+            0.5765625,
+            0.7333333333333333
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0060.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0060",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            921.0,
+            366.0,
+            1110.0,
+            795.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.4796875,
+            0.3388888888888889,
+            0.578125,
+            0.7361111111111112
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0061.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0061",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            921.0,
+            369.0,
+            1110.0,
+            801.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.4796875,
+            0.3416666666666667,
+            0.578125,
+            0.7416666666666667
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0062.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0062",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            924.0,
+            372.0,
+            1113.0,
+            804.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.48125,
+            0.34444444444444444,
+            0.5796875,
+            0.7444444444444445
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0063.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0063",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            921.0,
+            372.0,
+            1113.0,
+            807.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.4796875,
+            0.34444444444444444,
+            0.5796875,
+            0.7472222222222222
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0064.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0064",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            921.0,
+            372.0,
+            1113.0,
+            813.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.4796875,
+            0.34444444444444444,
+            0.5796875,
+            0.7527777777777778
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0065.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0065",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            918.0,
+            381.0,
+            1110.0,
+            813.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.478125,
+            0.3527777777777778,
+            0.578125,
+            0.7527777777777778
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0066.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0066",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            921.0,
+            378.0,
+            1110.0,
+            816.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.4796875,
+            0.35,
+            0.578125,
+            0.7555555555555555
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0067.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0067",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            918.0,
+            384.0,
+            1110.0,
+            822.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.478125,
+            0.35555555555555557,
+            0.578125,
+            0.7611111111111111
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0068.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0068",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            921.0,
+            387.0,
+            1110.0,
+            822.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.4796875,
+            0.35833333333333334,
+            0.578125,
+            0.7611111111111111
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0069.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0069",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            918.0,
+            387.0,
+            1110.0,
+            819.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.478125,
+            0.35833333333333334,
+            0.578125,
+            0.7583333333333333
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0070.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0070",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            924.0,
+            390.0,
+            1110.0,
+            831.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.48125,
+            0.3611111111111111,
+            0.578125,
+            0.7694444444444445
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0071.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0071",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            915.0,
+            393.0,
+            1107.0,
+            831.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.4765625,
+            0.3638888888888889,
+            0.5765625,
+            0.7694444444444445
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0072.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0072",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            921.0,
+            393.0,
+            1113.0,
+            828.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.4796875,
+            0.3638888888888889,
+            0.5796875,
+            0.7666666666666667
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0073.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0073",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            918.0,
+            393.0,
+            1110.0,
+            840.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.478125,
+            0.3638888888888889,
+            0.578125,
+            0.7777777777777778
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0074.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0074",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            918.0,
+            399.0,
+            1110.0,
+            837.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.478125,
+            0.36944444444444446,
+            0.578125,
+            0.775
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0075.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0075",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            912.0,
+            402.0,
+            1113.0,
+            843.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.475,
+            0.37222222222222223,
+            0.5796875,
+            0.7805555555555556
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0076.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0076",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            918.0,
+            405.0,
+            1110.0,
+            852.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.478125,
+            0.375,
+            0.578125,
+            0.7888888888888889
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0077.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0077",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            918.0,
+            405.0,
+            1110.0,
+            846.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.478125,
+            0.375,
+            0.578125,
+            0.7833333333333333
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0078.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0078",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            915.0,
+            408.0,
+            1110.0,
+            855.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.4765625,
+            0.37777777777777777,
+            0.578125,
+            0.7916666666666666
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0079.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0079",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            918.0,
+            408.0,
+            1110.0,
+            849.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.478125,
+            0.37777777777777777,
+            0.578125,
+            0.7861111111111111
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0080.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0080",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            918.0,
+            414.0,
+            1116.0,
+            855.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.478125,
+            0.38333333333333336,
+            0.58125,
+            0.7916666666666666
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0081.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0081",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            918.0,
+            423.0,
+            1110.0,
+            861.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.478125,
+            0.39166666666666666,
+            0.578125,
+            0.7972222222222223
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0082.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0082",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            918.0,
+            417.0,
+            1110.0,
+            861.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.478125,
+            0.3861111111111111,
+            0.578125,
+            0.7972222222222223
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0083.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0083",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            912.0,
+            423.0,
+            1110.0,
+            876.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.475,
+            0.39166666666666666,
+            0.578125,
+            0.8111111111111111
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0084.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0084",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            912.0,
+            417.0,
+            1110.0,
+            870.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.475,
+            0.3861111111111111,
+            0.578125,
+            0.8055555555555556
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0085.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0085",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            918.0,
+            426.0,
+            1107.0,
+            879.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.478125,
+            0.39444444444444443,
+            0.5765625,
+            0.8138888888888889
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0086.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0086",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            912.0,
+            429.0,
+            1110.0,
+            879.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.475,
+            0.3972222222222222,
+            0.578125,
+            0.8138888888888889
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0087.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0087",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            912.0,
+            432.0,
+            1110.0,
+            885.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.475,
+            0.4,
+            0.578125,
+            0.8194444444444444
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0088.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0088",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            909.0,
+            432.0,
+            1113.0,
+            885.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.4734375,
+            0.4,
+            0.5796875,
+            0.8194444444444444
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0089.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0089",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            912.0,
+            438.0,
+            1116.0,
+            888.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.475,
+            0.40555555555555556,
+            0.58125,
+            0.8222222222222222
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0090.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0090",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            912.0,
+            435.0,
+            1116.0,
+            894.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.475,
+            0.4027777777777778,
+            0.58125,
+            0.8277777777777777
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0091.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0091",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            912.0,
+            444.0,
+            1116.0,
+            900.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.475,
+            0.4111111111111111,
+            0.58125,
+            0.8333333333333334
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0092.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0092",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            915.0,
+            447.0,
+            1113.0,
+            900.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.4765625,
+            0.41388888888888886,
+            0.5796875,
+            0.8333333333333334
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0093.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0093",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            912.0,
+            450.0,
+            1107.0,
+            906.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.475,
+            0.4166666666666667,
+            0.5765625,
+            0.8388888888888889
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0094.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0094",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            912.0,
+            444.0,
+            1113.0,
+            906.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.475,
+            0.4111111111111111,
+            0.5796875,
+            0.8388888888888889
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0095.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0095",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            909.0,
+            456.0,
+            1113.0,
+            912.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.4734375,
+            0.4222222222222222,
+            0.5796875,
+            0.8444444444444444
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0096.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0096",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            915.0,
+            456.0,
+            1107.0,
+            912.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.4765625,
+            0.4222222222222222,
+            0.5765625,
+            0.8444444444444444
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0097.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0097",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            912.0,
+            459.0,
+            1107.0,
+            912.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.475,
+            0.425,
+            0.5765625,
+            0.8444444444444444
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0098.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0098",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            912.0,
+            459.0,
+            1113.0,
+            921.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.475,
+            0.425,
+            0.5796875,
+            0.8527777777777777
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0099.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0099",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            912.0,
+            462.0,
+            1110.0,
+            930.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.475,
+            0.42777777777777776,
+            0.578125,
+            0.8611111111111112
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0100.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0100",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            912.0,
+            465.0,
+            1116.0,
+            927.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.475,
+            0.4305555555555556,
+            0.58125,
+            0.8583333333333333
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0101.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0101",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            909.0,
+            468.0,
+            1116.0,
+            933.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.4734375,
+            0.43333333333333335,
+            0.58125,
+            0.8638888888888889
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0102.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0102",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            906.0,
+            465.0,
+            1110.0,
+            933.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.471875,
+            0.4305555555555556,
+            0.578125,
+            0.8638888888888889
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0103.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0103",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            909.0,
+            471.0,
+            1110.0,
+            942.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.4734375,
+            0.4361111111111111,
+            0.578125,
+            0.8722222222222222
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0104.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0104",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            912.0,
+            477.0,
+            1110.0,
+            948.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.475,
+            0.44166666666666665,
+            0.578125,
+            0.8777777777777778
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0105.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0105",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            909.0,
+            477.0,
+            1113.0,
+            948.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.4734375,
+            0.44166666666666665,
+            0.5796875,
+            0.8777777777777778
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0106.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0106",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            909.0,
+            480.0,
+            1116.0,
+            948.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.4734375,
+            0.4444444444444444,
+            0.58125,
+            0.8777777777777778
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0107.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0107",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            903.0,
+            483.0,
+            1110.0,
+            957.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.4703125,
+            0.44722222222222224,
+            0.578125,
+            0.8861111111111111
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0108.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0108",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            903.0,
+            486.0,
+            1116.0,
+            954.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.4703125,
+            0.45,
+            0.58125,
+            0.8833333333333333
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0109.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0109",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            903.0,
+            489.0,
+            1110.0,
+            963.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.4703125,
+            0.4527777777777778,
+            0.578125,
+            0.8916666666666667
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0110.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0110",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            903.0,
+            489.0,
+            1113.0,
+            966.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.4703125,
+            0.4527777777777778,
+            0.5796875,
+            0.8944444444444445
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0111.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0111",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            903.0,
+            492.0,
+            1113.0,
+            963.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.4703125,
+            0.45555555555555555,
+            0.5796875,
+            0.8916666666666667
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0112.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0112",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            900.0,
+            489.0,
+            1119.0,
+            975.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.46875,
+            0.4527777777777778,
+            0.5828125,
+            0.9027777777777778
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0113.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0113",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            909.0,
+            495.0,
+            1116.0,
+            975.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.4734375,
+            0.4583333333333333,
+            0.58125,
+            0.9027777777777778
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0114.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0114",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            903.0,
+            501.0,
+            1122.0,
+            981.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.4703125,
+            0.4638888888888889,
+            0.584375,
+            0.9083333333333333
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0115.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0115",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            906.0,
+            504.0,
+            1119.0,
+            984.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.471875,
+            0.4666666666666667,
+            0.5828125,
+            0.9111111111111111
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0116.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0116",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            903.0,
+            507.0,
+            1119.0,
+            993.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.4703125,
+            0.46944444444444444,
+            0.5828125,
+            0.9194444444444444
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0117.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0117",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            906.0,
+            513.0,
+            1116.0,
+            993.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.471875,
+            0.475,
+            0.58125,
+            0.9194444444444444
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0118.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0118",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            909.0,
+            516.0,
+            1116.0,
+            999.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.4734375,
+            0.4777777777777778,
+            0.58125,
+            0.925
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0119.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0119",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            903.0,
+            519.0,
+            1113.0,
+            999.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.4703125,
+            0.48055555555555557,
+            0.5796875,
+            0.925
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0120.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0120",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            906.0,
+            522.0,
+            1110.0,
+            1002.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.471875,
+            0.48333333333333334,
+            0.578125,
+            0.9277777777777778
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0121.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0121",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            903.0,
+            528.0,
+            1116.0,
+            1005.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.4703125,
+            0.4888888888888889,
+            0.58125,
+            0.9305555555555556
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0122.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0122",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            903.0,
+            525.0,
+            1116.0,
+            1011.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.4703125,
+            0.4861111111111111,
+            0.58125,
+            0.9361111111111111
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0123.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0123",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            903.0,
+            528.0,
+            1119.0,
+            1011.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.4703125,
+            0.4888888888888889,
+            0.5828125,
+            0.9361111111111111
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0124.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0124",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            900.0,
+            528.0,
+            1113.0,
+            1020.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.46875,
+            0.4888888888888889,
+            0.5796875,
+            0.9444444444444444
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0125.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0125",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            906.0,
+            537.0,
+            1110.0,
+            1020.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.471875,
+            0.49722222222222223,
+            0.578125,
+            0.9444444444444444
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0126.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0126",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            906.0,
+            537.0,
+            1113.0,
+            1026.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.471875,
+            0.49722222222222223,
+            0.5796875,
+            0.95
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0127.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0127",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            900.0,
+            540.0,
+            1113.0,
+            1035.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.46875,
+            0.5,
+            0.5796875,
+            0.9583333333333334
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0128.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0128",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            903.0,
+            546.0,
+            1110.0,
+            1029.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.4703125,
+            0.5055555555555555,
+            0.578125,
+            0.9527777777777777
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0129.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0129",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            906.0,
+            552.0,
+            1113.0,
+            1035.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.471875,
+            0.5111111111111111,
+            0.5796875,
+            0.9583333333333334
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0130.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0130",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            903.0,
+            552.0,
+            1116.0,
+            1038.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.4703125,
+            0.5111111111111111,
+            0.58125,
+            0.9611111111111111
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0131.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0131",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            900.0,
+            549.0,
+            1113.0,
+            1047.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.46875,
+            0.5083333333333333,
+            0.5796875,
+            0.9694444444444444
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0132.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0132",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            903.0,
+            558.0,
+            1116.0,
+            1053.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.4703125,
+            0.5166666666666667,
+            0.58125,
+            0.975
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0133.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0133",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            903.0,
+            558.0,
+            1113.0,
+            1053.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.4703125,
+            0.5166666666666667,
+            0.5796875,
+            0.975
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0134.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0134",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            900.0,
+            564.0,
+            1110.0,
+            1062.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.46875,
+            0.5222222222222223,
+            0.578125,
+            0.9833333333333333
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0135.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0135",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            894.0,
+            567.0,
+            1119.0,
+            1059.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.465625,
+            0.525,
+            0.5828125,
+            0.9805555555555555
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0136.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0136",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            900.0,
+            570.0,
+            1119.0,
+            1071.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.46875,
+            0.5277777777777778,
+            0.5828125,
+            0.9916666666666667
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0137.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0137",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            903.0,
+            564.0,
+            1119.0,
+            1068.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.4703125,
+            0.5222222222222223,
+            0.5828125,
+            0.9888888888888889
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0138.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0138",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            894.0,
+            579.0,
+            1116.0,
+            1080.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.465625,
+            0.5361111111111111,
+            0.58125,
+            1.0
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0139.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0139",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            909.0,
+            576.0,
+            1113.0,
+            1080.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.4734375,
+            0.5333333333333333,
+            0.5796875,
+            1.0
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0140.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0140",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            894.0,
+            579.0,
+            1113.0,
+            1080.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.465625,
+            0.5361111111111111,
+            0.5796875,
+            1.0
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0141.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0141",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            897.0,
+            582.0,
+            1116.0,
+            1080.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.4671875,
+            0.5388888888888889,
+            0.58125,
+            1.0
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0142.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0142",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            900.0,
+            591.0,
+            1116.0,
+            1080.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.46875,
+            0.5472222222222223,
+            0.58125,
+            1.0
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0143.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0143",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            897.0,
+            591.0,
+            1113.0,
+            1080.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.4671875,
+            0.5472222222222223,
+            0.5796875,
+            1.0
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0144.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0144",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            888.0,
+            585.0,
+            1116.0,
+            1080.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.4625,
+            0.5416666666666666,
+            0.58125,
+            1.0
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0145.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0145",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            897.0,
+            600.0,
+            1119.0,
+            1080.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.4671875,
+            0.5555555555555556,
+            0.5828125,
+            1.0
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0146.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0146",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            897.0,
+            597.0,
+            1113.0,
+            1080.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.4671875,
+            0.5527777777777778,
+            0.5796875,
+            1.0
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0147.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0147",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            897.0,
+            603.0,
+            1113.0,
+            1074.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.4671875,
+            0.5583333333333333,
+            0.5796875,
+            0.9944444444444445
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0148.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0148",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            885.0,
+            606.0,
+            1113.0,
+            1080.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.4609375,
+            0.5611111111111111,
+            0.5796875,
+            1.0
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0149.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0149",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            900.0,
+            615.0,
+            1119.0,
+            1080.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.46875,
+            0.5694444444444444,
+            0.5828125,
+            1.0
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0150.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0150",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            900.0,
+            618.0,
+            1116.0,
+            1080.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.46875,
+            0.5722222222222222,
+            0.58125,
+            1.0
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0151.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0151",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            900.0,
+            618.0,
+            1122.0,
+            1080.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.46875,
+            0.5722222222222222,
+            0.584375,
+            1.0
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0152.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0152",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            900.0,
+            621.0,
+            1116.0,
+            1080.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.46875,
+            0.575,
+            0.58125,
+            1.0
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0153.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0153",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            903.0,
+            624.0,
+            1119.0,
+            1080.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.4703125,
+            0.5777777777777777,
+            0.5828125,
+            1.0
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0154.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0154",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            897.0,
+            624.0,
+            1113.0,
+            1080.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.4671875,
+            0.5777777777777777,
+            0.5796875,
+            1.0
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0155.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0155",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            900.0,
+            633.0,
+            1116.0,
+            1080.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.46875,
+            0.5861111111111111,
+            0.58125,
+            1.0
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0156.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0156",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            903.0,
+            630.0,
+            1116.0,
+            1080.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.4703125,
+            0.5833333333333334,
+            0.58125,
+            1.0
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0157.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0157",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            888.0,
+            636.0,
+            1116.0,
+            1080.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.4625,
+            0.5888888888888889,
+            0.58125,
+            1.0
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0158.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0158",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            894.0,
+            639.0,
+            1113.0,
+            1080.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.465625,
+            0.5916666666666667,
+            0.5796875,
+            1.0
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0159.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0159",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            900.0,
+            645.0,
+            1116.0,
+            1080.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.46875,
+            0.5972222222222222,
+            0.58125,
+            1.0
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0160.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0160",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            900.0,
+            645.0,
+            1122.0,
+            1080.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.46875,
+            0.5972222222222222,
+            0.584375,
+            1.0
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0161.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0161",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            897.0,
+            645.0,
+            1116.0,
+            1080.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.4671875,
+            0.5972222222222222,
+            0.58125,
+            1.0
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0162.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0162",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            900.0,
+            654.0,
+            1116.0,
+            1080.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.46875,
+            0.6055555555555555,
+            0.58125,
+            1.0
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0163.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0163",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            894.0,
+            654.0,
+            1113.0,
+            1080.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.465625,
+            0.6055555555555555,
+            0.5796875,
+            1.0
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0164.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0164",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            897.0,
+            660.0,
+            1119.0,
+            1080.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.4671875,
+            0.6111111111111112,
+            0.5828125,
+            1.0
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0165.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0165",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            897.0,
+            669.0,
+            1122.0,
+            1080.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.4671875,
+            0.6194444444444445,
+            0.584375,
+            1.0
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0166.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0166",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            888.0,
+            669.0,
+            1125.0,
+            1080.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.4625,
+            0.6194444444444445,
+            0.5859375,
+            1.0
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0167.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0167",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            897.0,
+            675.0,
+            1119.0,
+            1080.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.4671875,
+            0.625,
+            0.5828125,
+            1.0
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0168.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0168",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            891.0,
+            675.0,
+            1116.0,
+            1080.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.4640625,
+            0.625,
+            0.58125,
+            1.0
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0169.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0169",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            897.0,
+            681.0,
+            1122.0,
+            1080.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.4671875,
+            0.6305555555555555,
+            0.584375,
+            1.0
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0170.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0170",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            894.0,
+            684.0,
+            1116.0,
+            1080.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.465625,
+            0.6333333333333333,
+            0.58125,
+            1.0
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0171.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0171",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            903.0,
+            684.0,
+            1122.0,
+            1080.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.4703125,
+            0.6333333333333333,
+            0.584375,
+            1.0
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0172.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0172",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            900.0,
+            687.0,
+            1119.0,
+            1080.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.46875,
+            0.6361111111111111,
+            0.5828125,
+            1.0
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0173.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0173",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            900.0,
+            687.0,
+            1119.0,
+            1080.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.46875,
+            0.6361111111111111,
+            0.5828125,
+            1.0
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0174.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0174",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            897.0,
+            696.0,
+            1116.0,
+            1080.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.4671875,
+            0.6444444444444445,
+            0.58125,
+            1.0
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0175.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0175",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            891.0,
+            696.0,
+            1113.0,
+            1080.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.4640625,
+            0.6444444444444445,
+            0.5796875,
+            1.0
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0176.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0176",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            894.0,
+            699.0,
+            1116.0,
+            1080.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.465625,
+            0.6472222222222223,
+            0.58125,
+            1.0
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0177.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0177",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            900.0,
+            696.0,
+            1119.0,
+            1080.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.46875,
+            0.6444444444444445,
+            0.5828125,
+            1.0
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0178.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0178",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            894.0,
+            705.0,
+            1119.0,
+            1080.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.465625,
+            0.6527777777777778,
+            0.5828125,
+            1.0
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0179.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0179",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            897.0,
+            711.0,
+            1116.0,
+            1080.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.4671875,
+            0.6583333333333333,
+            0.58125,
+            1.0
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0180.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0180",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            897.0,
+            720.0,
+            1113.0,
+            1080.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.4671875,
+            0.6666666666666666,
+            0.5796875,
+            1.0
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0181.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0181",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            900.0,
+            711.0,
+            1113.0,
+            1080.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.46875,
+            0.6583333333333333,
+            0.5796875,
+            1.0
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0182.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0182",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            894.0,
+            726.0,
+            1116.0,
+            1080.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.465625,
+            0.6722222222222223,
+            0.58125,
+            1.0
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0183.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0183",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            894.0,
+            726.0,
+            1116.0,
+            1080.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.465625,
+            0.6722222222222223,
+            0.58125,
+            1.0
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0184.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0184",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            897.0,
+            729.0,
+            1113.0,
+            1080.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.4671875,
+            0.675,
+            0.5796875,
+            1.0
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0185.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0185",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            894.0,
+            732.0,
+            1113.0,
+            1080.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.465625,
+            0.6777777777777778,
+            0.5796875,
+            1.0
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0186.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0186",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            891.0,
+            732.0,
+            1119.0,
+            1080.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.4640625,
+            0.6777777777777778,
+            0.5828125,
+            1.0
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0187.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0187",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            894.0,
+            738.0,
+            1116.0,
+            1080.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.465625,
+            0.6833333333333333,
+            0.58125,
+            1.0
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0188.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0188",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            900.0,
+            741.0,
+            1116.0,
+            1080.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.46875,
+            0.6861111111111111,
+            0.58125,
+            1.0
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0189.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0189",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            897.0,
+            741.0,
+            1113.0,
+            1080.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.4671875,
+            0.6861111111111111,
+            0.5796875,
+            1.0
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0190.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0190",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            897.0,
+            753.0,
+            1116.0,
+            1080.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.4671875,
+            0.6972222222222222,
+            0.58125,
+            1.0
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0191.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0191",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            894.0,
+            753.0,
+            1116.0,
+            1080.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.465625,
+            0.6972222222222222,
+            0.58125,
+            1.0
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0192.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0192",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            888.0,
+            750.0,
+            1119.0,
+            1080.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.4625,
+            0.6944444444444444,
+            0.5828125,
+            1.0
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0193.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0193",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            894.0,
+            762.0,
+            1119.0,
+            1080.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.465625,
+            0.7055555555555556,
+            0.5828125,
+            1.0
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0194.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0194",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            894.0,
+            768.0,
+            1122.0,
+            1080.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.465625,
+            0.7111111111111111,
+            0.584375,
+            1.0
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0195.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0195",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            894.0,
+            768.0,
+            1116.0,
+            1080.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.465625,
+            0.7111111111111111,
+            0.58125,
+            1.0
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0196.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0196",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            891.0,
+            765.0,
+            1116.0,
+            1080.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.4640625,
+            0.7083333333333334,
+            0.58125,
+            1.0
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0197.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0197",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            894.0,
+            774.0,
+            1119.0,
+            1080.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.465625,
+            0.7166666666666667,
+            0.5828125,
+            1.0
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0198.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0198",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            897.0,
+            774.0,
+            1113.0,
+            1080.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.4671875,
+            0.7166666666666667,
+            0.5796875,
+            1.0
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0199.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0199",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            888.0,
+            783.0,
+            1119.0,
+            1080.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.4625,
+            0.725,
+            0.5828125,
+            1.0
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0200.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0200",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            897.0,
+            777.0,
+            1113.0,
+            1080.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.4671875,
+            0.7194444444444444,
+            0.5796875,
+            1.0
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0201.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0201",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            894.0,
+            786.0,
+            1119.0,
+            1080.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.465625,
+            0.7277777777777777,
+            0.5828125,
+            1.0
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0202.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0202",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            897.0,
+            789.0,
+            1116.0,
+            1080.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.4671875,
+            0.7305555555555555,
+            0.58125,
+            1.0
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0203.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0203",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            888.0,
+            792.0,
+            1113.0,
+            1080.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.4625,
+            0.7333333333333333,
+            0.5796875,
+            1.0
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0204.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0204",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            888.0,
+            798.0,
+            1116.0,
+            1080.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.4625,
+            0.7388888888888889,
+            0.58125,
+            1.0
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0205.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0205",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            894.0,
+            804.0,
+            1113.0,
+            1080.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.465625,
+            0.7444444444444445,
+            0.5796875,
+            1.0
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0206.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0206",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            897.0,
+            810.0,
+            1113.0,
+            1080.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.4671875,
+            0.75,
+            0.5796875,
+            1.0
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0207.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0207",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            894.0,
+            810.0,
+            1113.0,
+            1080.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.465625,
+            0.75,
+            0.5796875,
+            1.0
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0208.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0208",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            891.0,
+            813.0,
+            1116.0,
+            1080.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.4640625,
+            0.7527777777777778,
+            0.58125,
+            1.0
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0209.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0209",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            894.0,
+            819.0,
+            1113.0,
+            1080.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.465625,
+            0.7583333333333333,
+            0.5796875,
+            1.0
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0210.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0210",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            897.0,
+            819.0,
+            1113.0,
+            1080.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.4671875,
+            0.7583333333333333,
+            0.5796875,
+            1.0
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0211.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0211",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            888.0,
+            819.0,
+            1119.0,
+            1080.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.4625,
+            0.7583333333333333,
+            0.5828125,
+            1.0
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0212.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0212",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            888.0,
+            828.0,
+            1113.0,
+            1080.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.4625,
+            0.7666666666666667,
+            0.5796875,
+            1.0
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0213.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0213",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            888.0,
+            831.0,
+            1116.0,
+            1080.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.4625,
+            0.7694444444444445,
+            0.58125,
+            1.0
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0214.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0214",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            897.0,
+            831.0,
+            1119.0,
+            1080.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.4671875,
+            0.7694444444444445,
+            0.5828125,
+            1.0
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0215.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0215",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            891.0,
+            834.0,
+            1116.0,
+            1080.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.4640625,
+            0.7722222222222223,
+            0.58125,
+            1.0
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0216.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0216",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            888.0,
+            840.0,
+            1113.0,
+            1080.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.4625,
+            0.7777777777777778,
+            0.5796875,
+            1.0
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0217.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0217",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            888.0,
+            849.0,
+            1116.0,
+            1080.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.4625,
+            0.7861111111111111,
+            0.58125,
+            1.0
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0218.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0218",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            897.0,
+            846.0,
+            1116.0,
+            1080.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.4671875,
+            0.7833333333333333,
+            0.58125,
+            1.0
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0219.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0219",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            894.0,
+            852.0,
+            1107.0,
+            1080.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.465625,
+            0.7888888888888889,
+            0.5765625,
+            1.0
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0220.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0220",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            897.0,
+            855.0,
+            1113.0,
+            1080.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.4671875,
+            0.7916666666666666,
+            0.5796875,
+            1.0
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0221.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0221",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            906.0,
+            858.0,
+            1116.0,
+            1080.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.471875,
+            0.7944444444444444,
+            0.58125,
+            1.0
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0222.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0222",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            894.0,
+            864.0,
+            1107.0,
+            1080.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.465625,
+            0.8,
+            0.5765625,
+            1.0
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0223.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0223",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            897.0,
+            867.0,
+            1110.0,
+            1080.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.4671875,
+            0.8027777777777778,
+            0.578125,
+            1.0
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0224.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0224",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            903.0,
+            873.0,
+            1107.0,
+            1080.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.4703125,
+            0.8083333333333333,
+            0.5765625,
+            1.0
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0225.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0225",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            903.0,
+            873.0,
+            1113.0,
+            1080.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.4703125,
+            0.8083333333333333,
+            0.5796875,
+            1.0
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_124735/gopro/0226.jpg",
+        "recording": "2023-09-21_124735",
+        "frame": "0226",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "incindiary_grenade",
+        "class_id": 2,
+        "bbox_xyxy": [
+            900.0,
+            873.0,
+            1110.0,
+            1080.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.46875,
+            0.8083333333333333,
+            0.578125,
+            1.0
+        ]
+    }
+]

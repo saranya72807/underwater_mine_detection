@@ -1,0 +1,35 @@
+{
+  "fusion_alpha": 0.5,
+  "rgb_checkpoint": "C:\\underwater_mine_detection\\results\\checkpoints\\fastvit_uxo_rgb_working.pth",
+  "sonar_checkpoint": "C:\\underwater_mine_detection\\results\\checkpoints\\fastvit_sonar_polar_cls_best.pth",
+  "results_by_turbidity": {
+    "clean": {
+      "samples": 386,
+      "rgb_only_acc": 98.19,
+      "sonar_only_acc": 100.0,
+      "fused_acc": 100.0,
+      "eval_seconds": 39.7
+    },
+    "light_turbidity": {
+      "samples": 386,
+      "rgb_only_acc": 98.7,
+      "sonar_only_acc": 100.0,
+      "fused_acc": 100.0,
+      "eval_seconds": 73.7
+    },
+    "moderate_turbidity": {
+      "samples": 386,
+      "rgb_only_acc": 98.45,
+      "sonar_only_acc": 100.0,
+      "fused_acc": 100.0,
+      "eval_seconds": 86.7
+    },
+    "heavy_turbidity": {
+      "samples": 386,
+      "rgb_only_acc": 49.22,
+      "sonar_only_acc": 100.0,
+      "fused_acc": 100.0,
+      "eval_seconds": 91.6
+    }
+  }
+}

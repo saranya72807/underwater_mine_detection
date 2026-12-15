@@ -1,0 +1,9 @@
+{
+  "held_out_recording": "2023-09-21_124735",
+  "baseline_unseen_acc": 55.36,
+  "improved_unseen_acc": 72.02,
+  "unseen_test_loss": 0.9181,
+  "correct": 121,
+  "total": 168,
+  "checkpoint": "C:\\underwater_mine_detection\\results\\checkpoints\\fastvit_sonar_roi_heldout_2023-09-21_124735.pth"
+}

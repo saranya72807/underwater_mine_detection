@@ -1,0 +1,4328 @@
+[
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0150.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0150",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            942.0,
+            600.0,
+            1413.0,
+            813.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.490625,
+            0.5555555555555556,
+            0.7359375,
+            0.7527777777777778
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0151.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0151",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            939.0,
+            600.0,
+            1416.0,
+            816.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.4890625,
+            0.5555555555555556,
+            0.7375,
+            0.7555555555555555
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0152.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0152",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            942.0,
+            600.0,
+            1419.0,
+            807.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.490625,
+            0.5555555555555556,
+            0.7390625,
+            0.7472222222222222
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0153.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0153",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            942.0,
+            600.0,
+            1425.0,
+            810.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.490625,
+            0.5555555555555556,
+            0.7421875,
+            0.75
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0154.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0154",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            948.0,
+            606.0,
+            1434.0,
+            813.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.49375,
+            0.5611111111111111,
+            0.746875,
+            0.7527777777777778
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0155.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0155",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            948.0,
+            600.0,
+            1434.0,
+            816.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.49375,
+            0.5555555555555556,
+            0.746875,
+            0.7555555555555555
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0156.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0156",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            942.0,
+            591.0,
+            1443.0,
+            813.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.490625,
+            0.5472222222222223,
+            0.7515625,
+            0.7527777777777778
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0157.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0157",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            948.0,
+            600.0,
+            1443.0,
+            819.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.49375,
+            0.5555555555555556,
+            0.7515625,
+            0.7583333333333333
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0158.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0158",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            948.0,
+            597.0,
+            1452.0,
+            813.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.49375,
+            0.5527777777777778,
+            0.75625,
+            0.7527777777777778
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0159.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0159",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            948.0,
+            597.0,
+            1449.0,
+            810.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.49375,
+            0.5527777777777778,
+            0.7546875,
+            0.75
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0160.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0160",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            951.0,
+            585.0,
+            1461.0,
+            813.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.4953125,
+            0.5416666666666666,
+            0.7609375,
+            0.7527777777777778
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0161.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0161",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            957.0,
+            591.0,
+            1464.0,
+            804.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.4984375,
+            0.5472222222222223,
+            0.7625,
+            0.7444444444444445
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0162.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0162",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            957.0,
+            591.0,
+            1470.0,
+            807.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.4984375,
+            0.5472222222222223,
+            0.765625,
+            0.7472222222222222
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0163.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0163",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            963.0,
+            585.0,
+            1464.0,
+            807.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.5015625,
+            0.5416666666666666,
+            0.7625,
+            0.7472222222222222
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0164.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0164",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            957.0,
+            585.0,
+            1485.0,
+            804.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.4984375,
+            0.5416666666666666,
+            0.7734375,
+            0.7444444444444445
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0165.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0165",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            960.0,
+            582.0,
+            1476.0,
+            807.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.5,
+            0.5388888888888889,
+            0.76875,
+            0.7472222222222222
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0166.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0166",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            960.0,
+            588.0,
+            1482.0,
+            807.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.5,
+            0.5444444444444444,
+            0.771875,
+            0.7472222222222222
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0167.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0167",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            966.0,
+            588.0,
+            1491.0,
+            804.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.503125,
+            0.5444444444444444,
+            0.7765625,
+            0.7444444444444445
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0168.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0168",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            969.0,
+            582.0,
+            1494.0,
+            810.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.5046875,
+            0.5388888888888889,
+            0.778125,
+            0.75
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0169.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0169",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            966.0,
+            579.0,
+            1500.0,
+            807.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.503125,
+            0.5361111111111111,
+            0.78125,
+            0.7472222222222222
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0170.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0170",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            972.0,
+            585.0,
+            1497.0,
+            804.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.50625,
+            0.5416666666666666,
+            0.7796875,
+            0.7444444444444445
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0171.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0171",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            972.0,
+            585.0,
+            1509.0,
+            804.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.50625,
+            0.5416666666666666,
+            0.7859375,
+            0.7444444444444445
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0172.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0172",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            975.0,
+            576.0,
+            1515.0,
+            804.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.5078125,
+            0.5333333333333333,
+            0.7890625,
+            0.7444444444444445
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0173.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0173",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            975.0,
+            576.0,
+            1518.0,
+            816.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.5078125,
+            0.5333333333333333,
+            0.790625,
+            0.7555555555555555
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0174.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0174",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            981.0,
+            573.0,
+            1518.0,
+            816.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.5109375,
+            0.5305555555555556,
+            0.790625,
+            0.7555555555555555
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0175.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0175",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            984.0,
+            576.0,
+            1524.0,
+            804.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.5125,
+            0.5333333333333333,
+            0.79375,
+            0.7444444444444445
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0176.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0176",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            984.0,
+            576.0,
+            1533.0,
+            807.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.5125,
+            0.5333333333333333,
+            0.7984375,
+            0.7472222222222222
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0177.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0177",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            987.0,
+            573.0,
+            1536.0,
+            804.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.5140625,
+            0.5305555555555556,
+            0.8,
+            0.7444444444444445
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0178.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0178",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            984.0,
+            570.0,
+            1548.0,
+            804.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.5125,
+            0.5277777777777778,
+            0.80625,
+            0.7444444444444445
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0179.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0179",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            984.0,
+            567.0,
+            1551.0,
+            804.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.5125,
+            0.525,
+            0.8078125,
+            0.7444444444444445
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0180.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0180",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            990.0,
+            573.0,
+            1560.0,
+            804.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.515625,
+            0.5305555555555556,
+            0.8125,
+            0.7444444444444445
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0181.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0181",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            990.0,
+            564.0,
+            1563.0,
+            795.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.515625,
+            0.5222222222222223,
+            0.8140625,
+            0.7361111111111112
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0182.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0182",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            993.0,
+            561.0,
+            1563.0,
+            798.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.5171875,
+            0.5194444444444445,
+            0.8140625,
+            0.7388888888888889
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0183.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0183",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            996.0,
+            573.0,
+            1572.0,
+            807.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.51875,
+            0.5305555555555556,
+            0.81875,
+            0.7472222222222222
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0184.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0184",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            996.0,
+            558.0,
+            1584.0,
+            804.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.51875,
+            0.5166666666666667,
+            0.825,
+            0.7444444444444445
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0185.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0185",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            999.0,
+            564.0,
+            1581.0,
+            810.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.5203125,
+            0.5222222222222223,
+            0.8234375,
+            0.75
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0186.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0186",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            996.0,
+            561.0,
+            1584.0,
+            801.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.51875,
+            0.5194444444444445,
+            0.825,
+            0.7416666666666667
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0187.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0187",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1005.0,
+            552.0,
+            1587.0,
+            798.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.5234375,
+            0.5111111111111111,
+            0.8265625,
+            0.7388888888888889
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0188.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0188",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1002.0,
+            555.0,
+            1602.0,
+            801.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.521875,
+            0.5138888888888888,
+            0.834375,
+            0.7416666666666667
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0189.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0189",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1011.0,
+            555.0,
+            1602.0,
+            801.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.5265625,
+            0.5138888888888888,
+            0.834375,
+            0.7416666666666667
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0190.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0190",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1011.0,
+            555.0,
+            1617.0,
+            810.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.5265625,
+            0.5138888888888888,
+            0.8421875,
+            0.75
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0191.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0191",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1011.0,
+            552.0,
+            1623.0,
+            801.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.5265625,
+            0.5111111111111111,
+            0.8453125,
+            0.7416666666666667
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0192.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0192",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1017.0,
+            546.0,
+            1620.0,
+            807.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.5296875,
+            0.5055555555555555,
+            0.84375,
+            0.7472222222222222
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0193.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0193",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1014.0,
+            549.0,
+            1638.0,
+            804.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.528125,
+            0.5083333333333333,
+            0.853125,
+            0.7444444444444445
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0194.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0194",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1011.0,
+            552.0,
+            1641.0,
+            801.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.5265625,
+            0.5111111111111111,
+            0.8546875,
+            0.7416666666666667
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0195.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0195",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1020.0,
+            540.0,
+            1638.0,
+            798.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.53125,
+            0.5,
+            0.853125,
+            0.7388888888888889
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0196.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0196",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1023.0,
+            546.0,
+            1644.0,
+            798.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.5328125,
+            0.5055555555555555,
+            0.85625,
+            0.7388888888888889
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0197.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0197",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1017.0,
+            546.0,
+            1647.0,
+            798.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.5296875,
+            0.5055555555555555,
+            0.8578125,
+            0.7388888888888889
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0198.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0198",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1026.0,
+            540.0,
+            1665.0,
+            798.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.534375,
+            0.5,
+            0.8671875,
+            0.7388888888888889
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0199.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0199",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1023.0,
+            543.0,
+            1671.0,
+            792.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.5328125,
+            0.5027777777777778,
+            0.8703125,
+            0.7333333333333333
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0200.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0200",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1026.0,
+            540.0,
+            1668.0,
+            795.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.534375,
+            0.5,
+            0.86875,
+            0.7361111111111112
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0201.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0201",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1029.0,
+            540.0,
+            1677.0,
+            789.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.5359375,
+            0.5,
+            0.8734375,
+            0.7305555555555555
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0202.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0202",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1029.0,
+            534.0,
+            1686.0,
+            798.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.5359375,
+            0.49444444444444446,
+            0.878125,
+            0.7388888888888889
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0203.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0203",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1032.0,
+            540.0,
+            1695.0,
+            795.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.5375,
+            0.5,
+            0.8828125,
+            0.7361111111111112
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0204.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0204",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1035.0,
+            537.0,
+            1698.0,
+            801.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.5390625,
+            0.49722222222222223,
+            0.884375,
+            0.7416666666666667
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0205.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0205",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1035.0,
+            528.0,
+            1707.0,
+            789.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.5390625,
+            0.4888888888888889,
+            0.8890625,
+            0.7305555555555555
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0206.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0206",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1038.0,
+            537.0,
+            1713.0,
+            801.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.540625,
+            0.49722222222222223,
+            0.8921875,
+            0.7416666666666667
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0207.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0207",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1041.0,
+            528.0,
+            1716.0,
+            795.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.5421875,
+            0.4888888888888889,
+            0.89375,
+            0.7361111111111112
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0208.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0208",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1041.0,
+            525.0,
+            1722.0,
+            792.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.5421875,
+            0.4861111111111111,
+            0.896875,
+            0.7333333333333333
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0209.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0209",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1050.0,
+            519.0,
+            1743.0,
+            795.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.546875,
+            0.48055555555555557,
+            0.9078125,
+            0.7361111111111112
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0210.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0210",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1035.0,
+            522.0,
+            1752.0,
+            789.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.5390625,
+            0.48333333333333334,
+            0.9125,
+            0.7305555555555555
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0211.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0211",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1056.0,
+            525.0,
+            1746.0,
+            795.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.55,
+            0.4861111111111111,
+            0.909375,
+            0.7361111111111112
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0212.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0212",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1056.0,
+            516.0,
+            1755.0,
+            801.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.55,
+            0.4777777777777778,
+            0.9140625,
+            0.7416666666666667
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0213.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0213",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1059.0,
+            513.0,
+            1764.0,
+            795.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.5515625,
+            0.475,
+            0.91875,
+            0.7361111111111112
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0214.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0214",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1056.0,
+            519.0,
+            1767.0,
+            789.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.55,
+            0.48055555555555557,
+            0.9203125,
+            0.7305555555555555
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0215.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0215",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1059.0,
+            507.0,
+            1779.0,
+            786.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.5515625,
+            0.46944444444444444,
+            0.9265625,
+            0.7277777777777777
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0216.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0216",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1059.0,
+            516.0,
+            1797.0,
+            795.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.5515625,
+            0.4777777777777778,
+            0.9359375,
+            0.7361111111111112
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0217.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0217",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1059.0,
+            507.0,
+            1794.0,
+            783.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.5515625,
+            0.46944444444444444,
+            0.934375,
+            0.725
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0218.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0218",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1059.0,
+            510.0,
+            1800.0,
+            783.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.5515625,
+            0.4722222222222222,
+            0.9375,
+            0.725
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0219.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0219",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1062.0,
+            510.0,
+            1806.0,
+            792.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.553125,
+            0.4722222222222222,
+            0.940625,
+            0.7333333333333333
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0220.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0220",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1065.0,
+            501.0,
+            1815.0,
+            789.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.5546875,
+            0.4638888888888889,
+            0.9453125,
+            0.7305555555555555
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0221.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0221",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1065.0,
+            510.0,
+            1827.0,
+            789.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.5546875,
+            0.4722222222222222,
+            0.9515625,
+            0.7305555555555555
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0222.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0222",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1068.0,
+            504.0,
+            1836.0,
+            789.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.55625,
+            0.4666666666666667,
+            0.95625,
+            0.7305555555555555
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0223.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0223",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1074.0,
+            504.0,
+            1839.0,
+            789.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.559375,
+            0.4666666666666667,
+            0.9578125,
+            0.7305555555555555
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0224.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0224",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1080.0,
+            501.0,
+            1854.0,
+            792.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.5625,
+            0.4638888888888889,
+            0.965625,
+            0.7333333333333333
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0225.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0225",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1083.0,
+            492.0,
+            1863.0,
+            783.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.5640625,
+            0.45555555555555555,
+            0.9703125,
+            0.725
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0226.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0226",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1086.0,
+            501.0,
+            1866.0,
+            789.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.565625,
+            0.4638888888888889,
+            0.971875,
+            0.7305555555555555
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0227.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0227",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1077.0,
+            504.0,
+            1875.0,
+            786.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.5609375,
+            0.4666666666666667,
+            0.9765625,
+            0.7277777777777777
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0228.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0228",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1089.0,
+            504.0,
+            1887.0,
+            780.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.5671875,
+            0.4666666666666667,
+            0.9828125,
+            0.7222222222222222
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0229.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0229",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1098.0,
+            492.0,
+            1890.0,
+            783.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.571875,
+            0.45555555555555555,
+            0.984375,
+            0.725
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0230.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0230",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1098.0,
+            492.0,
+            1914.0,
+            780.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.571875,
+            0.45555555555555555,
+            0.996875,
+            0.7222222222222222
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0231.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0231",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1095.0,
+            489.0,
+            1911.0,
+            798.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.5703125,
+            0.4527777777777778,
+            0.9953125,
+            0.7388888888888889
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0232.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0232",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1092.0,
+            495.0,
+            1920.0,
+            780.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.56875,
+            0.4583333333333333,
+            1.0,
+            0.7222222222222222
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0233.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0233",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1101.0,
+            489.0,
+            1920.0,
+            777.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.5734375,
+            0.4527777777777778,
+            1.0,
+            0.7194444444444444
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0234.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0234",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1101.0,
+            480.0,
+            1920.0,
+            777.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.5734375,
+            0.4444444444444444,
+            1.0,
+            0.7194444444444444
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0235.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0235",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1101.0,
+            486.0,
+            1920.0,
+            777.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.5734375,
+            0.45,
+            1.0,
+            0.7194444444444444
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0236.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0236",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1107.0,
+            483.0,
+            1920.0,
+            780.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.5765625,
+            0.44722222222222224,
+            1.0,
+            0.7222222222222222
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0237.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0237",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1107.0,
+            480.0,
+            1920.0,
+            783.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.5765625,
+            0.4444444444444444,
+            1.0,
+            0.725
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0238.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0238",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1107.0,
+            474.0,
+            1920.0,
+            777.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.5765625,
+            0.4388888888888889,
+            1.0,
+            0.7194444444444444
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0239.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0239",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1113.0,
+            480.0,
+            1920.0,
+            780.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.5796875,
+            0.4444444444444444,
+            1.0,
+            0.7222222222222222
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0240.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0240",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1119.0,
+            471.0,
+            1920.0,
+            777.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.5828125,
+            0.4361111111111111,
+            1.0,
+            0.7194444444444444
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0241.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0241",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1122.0,
+            483.0,
+            1920.0,
+            777.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.584375,
+            0.44722222222222224,
+            1.0,
+            0.7194444444444444
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0242.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0242",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1125.0,
+            480.0,
+            1920.0,
+            774.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.5859375,
+            0.4444444444444444,
+            1.0,
+            0.7166666666666667
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0243.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0243",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1122.0,
+            477.0,
+            1920.0,
+            774.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.584375,
+            0.44166666666666665,
+            1.0,
+            0.7166666666666667
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0244.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0244",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1125.0,
+            468.0,
+            1920.0,
+            771.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.5859375,
+            0.43333333333333335,
+            1.0,
+            0.7138888888888889
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0245.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0245",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1128.0,
+            477.0,
+            1920.0,
+            771.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.5875,
+            0.44166666666666665,
+            1.0,
+            0.7138888888888889
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0246.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0246",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1128.0,
+            474.0,
+            1920.0,
+            771.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.5875,
+            0.4388888888888889,
+            1.0,
+            0.7138888888888889
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0247.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0247",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1134.0,
+            465.0,
+            1920.0,
+            765.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.590625,
+            0.4305555555555556,
+            1.0,
+            0.7083333333333334
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0248.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0248",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1131.0,
+            474.0,
+            1920.0,
+            771.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.5890625,
+            0.4388888888888889,
+            1.0,
+            0.7138888888888889
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0249.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0249",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1140.0,
+            468.0,
+            1920.0,
+            774.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.59375,
+            0.43333333333333335,
+            1.0,
+            0.7166666666666667
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0250.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0250",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1134.0,
+            471.0,
+            1920.0,
+            777.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.590625,
+            0.4361111111111111,
+            1.0,
+            0.7194444444444444
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0251.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0251",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1146.0,
+            471.0,
+            1920.0,
+            768.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.596875,
+            0.4361111111111111,
+            1.0,
+            0.7111111111111111
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0252.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0252",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1149.0,
+            468.0,
+            1920.0,
+            765.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.5984375,
+            0.43333333333333335,
+            1.0,
+            0.7083333333333334
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0253.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0253",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1146.0,
+            456.0,
+            1920.0,
+            765.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.596875,
+            0.4222222222222222,
+            1.0,
+            0.7083333333333334
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0254.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0254",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1152.0,
+            459.0,
+            1920.0,
+            765.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.6,
+            0.425,
+            1.0,
+            0.7083333333333334
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0255.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0255",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1149.0,
+            462.0,
+            1920.0,
+            774.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.5984375,
+            0.42777777777777776,
+            1.0,
+            0.7166666666666667
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0256.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0256",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1155.0,
+            459.0,
+            1920.0,
+            768.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.6015625,
+            0.425,
+            1.0,
+            0.7111111111111111
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0257.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0257",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1161.0,
+            462.0,
+            1920.0,
+            765.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.6046875,
+            0.42777777777777776,
+            1.0,
+            0.7083333333333334
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0258.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0258",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1164.0,
+            456.0,
+            1920.0,
+            765.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.60625,
+            0.4222222222222222,
+            1.0,
+            0.7083333333333334
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0259.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0259",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1170.0,
+            447.0,
+            1920.0,
+            777.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.609375,
+            0.41388888888888886,
+            1.0,
+            0.7194444444444444
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0260.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0260",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1173.0,
+            447.0,
+            1920.0,
+            762.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.6109375,
+            0.41388888888888886,
+            1.0,
+            0.7055555555555556
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0261.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0261",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1170.0,
+            441.0,
+            1920.0,
+            765.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.609375,
+            0.4083333333333333,
+            1.0,
+            0.7083333333333334
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0262.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0262",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1173.0,
+            447.0,
+            1920.0,
+            759.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.6109375,
+            0.41388888888888886,
+            1.0,
+            0.7027777777777777
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0263.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0263",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1173.0,
+            447.0,
+            1920.0,
+            765.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.6109375,
+            0.41388888888888886,
+            1.0,
+            0.7083333333333334
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0264.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0264",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1176.0,
+            438.0,
+            1920.0,
+            762.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.6125,
+            0.40555555555555556,
+            1.0,
+            0.7055555555555556
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0265.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0265",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1176.0,
+            441.0,
+            1920.0,
+            759.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.6125,
+            0.4083333333333333,
+            1.0,
+            0.7027777777777777
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0266.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0266",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1182.0,
+            432.0,
+            1920.0,
+            765.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.615625,
+            0.4,
+            1.0,
+            0.7083333333333334
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0267.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0267",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1182.0,
+            435.0,
+            1920.0,
+            762.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.615625,
+            0.4027777777777778,
+            1.0,
+            0.7055555555555556
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0268.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0268",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1194.0,
+            435.0,
+            1920.0,
+            759.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.621875,
+            0.4027777777777778,
+            1.0,
+            0.7027777777777777
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0269.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0269",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1188.0,
+            432.0,
+            1920.0,
+            756.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.61875,
+            0.4,
+            1.0,
+            0.7
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0270.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0270",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1194.0,
+            435.0,
+            1920.0,
+            759.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.621875,
+            0.4027777777777778,
+            1.0,
+            0.7027777777777777
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0271.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0271",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1200.0,
+            435.0,
+            1920.0,
+            753.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.625,
+            0.4027777777777778,
+            1.0,
+            0.6972222222222222
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0272.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0272",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1200.0,
+            432.0,
+            1920.0,
+            756.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.625,
+            0.4,
+            1.0,
+            0.7
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0273.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0273",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1206.0,
+            426.0,
+            1920.0,
+            756.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.628125,
+            0.39444444444444443,
+            1.0,
+            0.7
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0274.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0274",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1203.0,
+            438.0,
+            1920.0,
+            759.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.6265625,
+            0.40555555555555556,
+            1.0,
+            0.7027777777777777
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0275.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0275",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1203.0,
+            426.0,
+            1920.0,
+            762.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.6265625,
+            0.39444444444444443,
+            1.0,
+            0.7055555555555556
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0276.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0276",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1212.0,
+            426.0,
+            1920.0,
+            753.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.63125,
+            0.39444444444444443,
+            1.0,
+            0.6972222222222222
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0277.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0277",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1218.0,
+            426.0,
+            1920.0,
+            753.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.634375,
+            0.39444444444444443,
+            1.0,
+            0.6972222222222222
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0278.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0278",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1221.0,
+            429.0,
+            1920.0,
+            756.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.6359375,
+            0.3972222222222222,
+            1.0,
+            0.7
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0279.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0279",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1221.0,
+            417.0,
+            1920.0,
+            750.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.6359375,
+            0.3861111111111111,
+            1.0,
+            0.6944444444444444
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0280.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0280",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1218.0,
+            432.0,
+            1920.0,
+            744.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.634375,
+            0.4,
+            1.0,
+            0.6888888888888889
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0281.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0281",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1221.0,
+            426.0,
+            1920.0,
+            753.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.6359375,
+            0.39444444444444443,
+            1.0,
+            0.6972222222222222
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0282.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0282",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1227.0,
+            417.0,
+            1920.0,
+            750.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.6390625,
+            0.3861111111111111,
+            1.0,
+            0.6944444444444444
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0283.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0283",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1233.0,
+            426.0,
+            1920.0,
+            750.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.6421875,
+            0.39444444444444443,
+            1.0,
+            0.6944444444444444
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0284.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0284",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1233.0,
+            423.0,
+            1920.0,
+            750.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.6421875,
+            0.39166666666666666,
+            1.0,
+            0.6944444444444444
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0285.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0285",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1236.0,
+            426.0,
+            1920.0,
+            753.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.64375,
+            0.39444444444444443,
+            1.0,
+            0.6972222222222222
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0286.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0286",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1242.0,
+            420.0,
+            1920.0,
+            750.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.646875,
+            0.3888888888888889,
+            1.0,
+            0.6944444444444444
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0287.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0287",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1245.0,
+            414.0,
+            1920.0,
+            750.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.6484375,
+            0.38333333333333336,
+            1.0,
+            0.6944444444444444
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0288.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0288",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1248.0,
+            420.0,
+            1920.0,
+            750.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.65,
+            0.3888888888888889,
+            1.0,
+            0.6944444444444444
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0289.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0289",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1245.0,
+            420.0,
+            1920.0,
+            744.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.6484375,
+            0.3888888888888889,
+            1.0,
+            0.6888888888888889
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0290.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0290",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1245.0,
+            411.0,
+            1920.0,
+            744.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.6484375,
+            0.38055555555555554,
+            1.0,
+            0.6888888888888889
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0291.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0291",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1260.0,
+            411.0,
+            1920.0,
+            747.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.65625,
+            0.38055555555555554,
+            1.0,
+            0.6916666666666667
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0292.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0292",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1257.0,
+            414.0,
+            1920.0,
+            744.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.6546875,
+            0.38333333333333336,
+            1.0,
+            0.6888888888888889
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0293.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0293",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1260.0,
+            414.0,
+            1920.0,
+            744.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.65625,
+            0.38333333333333336,
+            1.0,
+            0.6888888888888889
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0294.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0294",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1269.0,
+            417.0,
+            1920.0,
+            741.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.6609375,
+            0.3861111111111111,
+            1.0,
+            0.6861111111111111
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0295.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0295",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1269.0,
+            420.0,
+            1920.0,
+            741.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.6609375,
+            0.3888888888888889,
+            1.0,
+            0.6861111111111111
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0296.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0296",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1269.0,
+            417.0,
+            1920.0,
+            738.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.6609375,
+            0.3861111111111111,
+            1.0,
+            0.6833333333333333
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0297.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0297",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1272.0,
+            408.0,
+            1920.0,
+            741.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.6625,
+            0.37777777777777777,
+            1.0,
+            0.6861111111111111
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0298.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0298",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1278.0,
+            417.0,
+            1920.0,
+            744.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.665625,
+            0.3861111111111111,
+            1.0,
+            0.6888888888888889
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0299.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0299",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1287.0,
+            414.0,
+            1920.0,
+            741.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.6703125,
+            0.38333333333333336,
+            1.0,
+            0.6861111111111111
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0300.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0300",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1287.0,
+            414.0,
+            1920.0,
+            738.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.6703125,
+            0.38333333333333336,
+            1.0,
+            0.6833333333333333
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0301.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0301",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1293.0,
+            408.0,
+            1920.0,
+            735.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.6734375,
+            0.37777777777777777,
+            1.0,
+            0.6805555555555556
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0302.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0302",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1290.0,
+            411.0,
+            1920.0,
+            738.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.671875,
+            0.38055555555555554,
+            1.0,
+            0.6833333333333333
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0303.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0303",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1299.0,
+            408.0,
+            1920.0,
+            735.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.6765625,
+            0.37777777777777777,
+            1.0,
+            0.6805555555555556
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0304.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0304",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1296.0,
+            402.0,
+            1920.0,
+            738.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.675,
+            0.37222222222222223,
+            1.0,
+            0.6833333333333333
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0305.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0305",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1305.0,
+            417.0,
+            1920.0,
+            732.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.6796875,
+            0.3861111111111111,
+            1.0,
+            0.6777777777777778
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0306.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0306",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1305.0,
+            414.0,
+            1920.0,
+            741.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.6796875,
+            0.38333333333333336,
+            1.0,
+            0.6861111111111111
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0307.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0307",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1311.0,
+            411.0,
+            1920.0,
+            732.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.6828125,
+            0.38055555555555554,
+            1.0,
+            0.6777777777777778
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0308.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0308",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1311.0,
+            405.0,
+            1920.0,
+            729.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.6828125,
+            0.375,
+            1.0,
+            0.675
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0309.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0309",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1320.0,
+            417.0,
+            1920.0,
+            732.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.6875,
+            0.3861111111111111,
+            1.0,
+            0.6777777777777778
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0310.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0310",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1323.0,
+            420.0,
+            1920.0,
+            729.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.6890625,
+            0.3888888888888889,
+            1.0,
+            0.675
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0311.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0311",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1329.0,
+            420.0,
+            1920.0,
+            726.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.6921875,
+            0.3888888888888889,
+            1.0,
+            0.6722222222222223
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0312.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0312",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1326.0,
+            411.0,
+            1920.0,
+            726.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.690625,
+            0.38055555555555554,
+            1.0,
+            0.6722222222222223
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0313.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0313",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1335.0,
+            423.0,
+            1920.0,
+            726.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.6953125,
+            0.39166666666666666,
+            1.0,
+            0.6722222222222223
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0314.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0314",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1335.0,
+            417.0,
+            1920.0,
+            726.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.6953125,
+            0.3861111111111111,
+            1.0,
+            0.6722222222222223
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0315.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0315",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1338.0,
+            414.0,
+            1920.0,
+            726.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.696875,
+            0.38333333333333336,
+            1.0,
+            0.6722222222222223
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0316.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0316",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1347.0,
+            417.0,
+            1920.0,
+            729.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.7015625,
+            0.3861111111111111,
+            1.0,
+            0.675
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0317.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0317",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1350.0,
+            417.0,
+            1920.0,
+            720.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.703125,
+            0.3861111111111111,
+            1.0,
+            0.6666666666666666
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0318.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0318",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1350.0,
+            420.0,
+            1920.0,
+            729.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.703125,
+            0.3888888888888889,
+            1.0,
+            0.675
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0319.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0319",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1356.0,
+            414.0,
+            1920.0,
+            723.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.70625,
+            0.38333333333333336,
+            1.0,
+            0.6694444444444444
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0320.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0320",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1362.0,
+            414.0,
+            1920.0,
+            726.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.709375,
+            0.38333333333333336,
+            1.0,
+            0.6722222222222223
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0321.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0321",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1359.0,
+            423.0,
+            1920.0,
+            729.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.7078125,
+            0.39166666666666666,
+            1.0,
+            0.675
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0322.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0322",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1374.0,
+            417.0,
+            1920.0,
+            723.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.715625,
+            0.3861111111111111,
+            1.0,
+            0.6694444444444444
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0323.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0323",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1365.0,
+            417.0,
+            1920.0,
+            720.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.7109375,
+            0.3861111111111111,
+            1.0,
+            0.6666666666666666
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0324.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0324",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1377.0,
+            420.0,
+            1920.0,
+            720.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.7171875,
+            0.3888888888888889,
+            1.0,
+            0.6666666666666666
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0325.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0325",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1374.0,
+            423.0,
+            1920.0,
+            717.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.715625,
+            0.39166666666666666,
+            1.0,
+            0.6638888888888889
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0326.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0326",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1380.0,
+            423.0,
+            1920.0,
+            720.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.71875,
+            0.39166666666666666,
+            1.0,
+            0.6666666666666666
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0327.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0327",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1389.0,
+            429.0,
+            1920.0,
+            717.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.7234375,
+            0.3972222222222222,
+            1.0,
+            0.6638888888888889
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0328.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0328",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1389.0,
+            423.0,
+            1920.0,
+            714.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.7234375,
+            0.39166666666666666,
+            1.0,
+            0.6611111111111111
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0329.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0329",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1389.0,
+            420.0,
+            1920.0,
+            714.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.7234375,
+            0.3888888888888889,
+            1.0,
+            0.6611111111111111
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0330.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0330",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1398.0,
+            429.0,
+            1920.0,
+            711.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.728125,
+            0.3972222222222222,
+            1.0,
+            0.6583333333333333
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0331.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0331",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1398.0,
+            423.0,
+            1920.0,
+            714.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.728125,
+            0.39166666666666666,
+            1.0,
+            0.6611111111111111
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0332.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0332",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1410.0,
+            435.0,
+            1920.0,
+            705.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.734375,
+            0.4027777777777778,
+            1.0,
+            0.6527777777777778
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0333.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0333",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1413.0,
+            426.0,
+            1920.0,
+            711.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.7359375,
+            0.39444444444444443,
+            1.0,
+            0.6583333333333333
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0334.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0334",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1413.0,
+            438.0,
+            1920.0,
+            711.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.7359375,
+            0.40555555555555556,
+            1.0,
+            0.6583333333333333
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0335.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0335",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1413.0,
+            432.0,
+            1920.0,
+            708.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.7359375,
+            0.4,
+            1.0,
+            0.6555555555555556
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0336.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0336",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1425.0,
+            432.0,
+            1920.0,
+            708.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.7421875,
+            0.4,
+            1.0,
+            0.6555555555555556
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0337.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0337",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1425.0,
+            432.0,
+            1920.0,
+            708.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.7421875,
+            0.4,
+            1.0,
+            0.6555555555555556
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0338.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0338",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1434.0,
+            441.0,
+            1920.0,
+            705.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.746875,
+            0.4083333333333333,
+            1.0,
+            0.6527777777777778
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0339.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0339",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1440.0,
+            441.0,
+            1920.0,
+            711.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.75,
+            0.4083333333333333,
+            1.0,
+            0.6583333333333333
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0340.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0340",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1437.0,
+            444.0,
+            1920.0,
+            708.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.7484375,
+            0.4111111111111111,
+            1.0,
+            0.6555555555555556
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0341.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0341",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1449.0,
+            441.0,
+            1920.0,
+            708.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.7546875,
+            0.4083333333333333,
+            1.0,
+            0.6555555555555556
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0342.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0342",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1452.0,
+            447.0,
+            1920.0,
+            711.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.75625,
+            0.41388888888888886,
+            1.0,
+            0.6583333333333333
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0343.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0343",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1455.0,
+            441.0,
+            1920.0,
+            702.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.7578125,
+            0.4083333333333333,
+            1.0,
+            0.65
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0344.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0344",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1458.0,
+            441.0,
+            1920.0,
+            699.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.759375,
+            0.4083333333333333,
+            1.0,
+            0.6472222222222223
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0345.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0345",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1470.0,
+            459.0,
+            1920.0,
+            699.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.765625,
+            0.425,
+            1.0,
+            0.6472222222222223
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0346.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0346",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1473.0,
+            456.0,
+            1920.0,
+            699.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.7671875,
+            0.4222222222222222,
+            1.0,
+            0.6472222222222223
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0347.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0347",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1476.0,
+            456.0,
+            1920.0,
+            705.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.76875,
+            0.4222222222222222,
+            1.0,
+            0.6527777777777778
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0348.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0348",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1485.0,
+            459.0,
+            1920.0,
+            705.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.7734375,
+            0.425,
+            1.0,
+            0.6527777777777778
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0349.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0349",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1488.0,
+            456.0,
+            1920.0,
+            705.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.775,
+            0.4222222222222222,
+            1.0,
+            0.6527777777777778
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0350.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0350",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1485.0,
+            462.0,
+            1920.0,
+            702.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.7734375,
+            0.42777777777777776,
+            1.0,
+            0.65
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0351.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0351",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1494.0,
+            459.0,
+            1920.0,
+            696.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.778125,
+            0.425,
+            1.0,
+            0.6444444444444445
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0352.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0352",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1494.0,
+            462.0,
+            1920.0,
+            702.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.778125,
+            0.42777777777777776,
+            1.0,
+            0.65
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0353.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0353",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1503.0,
+            459.0,
+            1920.0,
+            702.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.7828125,
+            0.425,
+            1.0,
+            0.65
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0354.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0354",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1503.0,
+            471.0,
+            1920.0,
+            705.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.7828125,
+            0.4361111111111111,
+            1.0,
+            0.6527777777777778
+        ]
+    },
+    {
+        "image_path": "original_datasets/UXO/uxo_samples/2023-09-21_105856/gopro/0355.jpg",
+        "recording": "2023-09-21_105856",
+        "frame": "0355",
+        "image_width": 1920,
+        "image_height": 1080,
+        "class_name": "mortar_shell",
+        "class_id": 1,
+        "bbox_xyxy": [
+            1515.0,
+            453.0,
+            1920.0,
+            693.0
+        ],
+        "bbox_normalized_xyxy": [
+            0.7890625,
+            0.41944444444444445,
+            1.0,
+            0.6416666666666667
+        ]
+    }
+]

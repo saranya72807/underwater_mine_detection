@@ -1,0 +1,154 @@
+[
+    {
+        "image_number": 1,
+        "ground_truth_class": "incindiary_grenade",
+        "predicted_class": "incindiary_grenade",
+        "confidence": 0.9966,
+        "ground_truth_box": [
+            0.4468750059604645,
+            0.4861111044883728,
+            0.606249988079071,
+            0.8416666388511658
+        ],
+        "predicted_box": [
+            0.4512866400182247,
+            0.48116662725806236,
+            0.599879901856184,
+            0.839050468057394
+        ],
+        "confidence_threshold_passed": true
+    },
+    {
+        "image_number": 2,
+        "ground_truth_class": "incindiary_grenade",
+        "predicted_class": "incindiary_grenade",
+        "confidence": 0.999,
+        "ground_truth_box": [
+            0.39375001192092896,
+            0.550000011920929,
+            0.625,
+            0.8194444179534912
+        ],
+        "predicted_box": [
+            0.4201457751914859,
+            0.5467604547739029,
+            0.6004706872627139,
+            0.8215843290090561
+        ],
+        "confidence_threshold_passed": true
+    },
+    {
+        "image_number": 3,
+        "ground_truth_class": "mortar_shell",
+        "predicted_class": "mortar_shell",
+        "confidence": 0.9793,
+        "ground_truth_box": [
+            0.3828125,
+            0.5583333373069763,
+            0.621874988079071,
+            0.8722222447395325
+        ],
+        "predicted_box": [
+            0.36758748441934586,
+            0.5461704358458519,
+            0.6155931428074837,
+            0.884665958583355
+        ],
+        "confidence_threshold_passed": true
+    },
+    {
+        "image_number": 4,
+        "ground_truth_class": "100lbs_aircraft_bomb",
+        "predicted_class": "100lbs_aircraft_bomb",
+        "confidence": 0.9997,
+        "ground_truth_box": [
+            0.36406248807907104,
+            0.39722222089767456,
+            0.698437511920929,
+            0.6805555820465088
+        ],
+        "predicted_box": [
+            0.3840515371412039,
+            0.3986840061843395,
+            0.6695419903844595,
+            0.667536299675703
+        ],
+        "confidence_threshold_passed": true
+    },
+    {
+        "image_number": 5,
+        "ground_truth_class": "incindiary_grenade",
+        "predicted_class": "incindiary_grenade",
+        "confidence": 0.9987,
+        "ground_truth_box": [
+            0.4515624940395355,
+            0.4888888895511627,
+            0.596875011920929,
+            0.855555534362793
+        ],
+        "predicted_box": [
+            0.4624351467937231,
+            0.49107708781957626,
+            0.5883954223245382,
+            0.8498629853129387
+        ],
+        "confidence_threshold_passed": true
+    },
+    {
+        "image_number": 6,
+        "ground_truth_class": "incindiary_grenade",
+        "predicted_class": "incindiary_grenade",
+        "confidence": 0.99,
+        "ground_truth_box": [
+            0.4203124940395355,
+            0.49166667461395264,
+            0.614062488079071,
+            0.7722222208976746
+        ],
+        "predicted_box": [
+            0.43181528709828854,
+            0.5188013585284352,
+            0.5922112818807364,
+            0.761275720782578
+        ],
+        "confidence_threshold_passed": true
+    },
+    {
+        "image_number": 7,
+        "ground_truth_class": "incindiary_grenade",
+        "predicted_class": "incindiary_grenade",
+        "confidence": 0.9993,
+        "ground_truth_box": [
+            0.42656248807907104,
+            0.49444442987442017,
+            0.620312511920929,
+            0.8222222328186035
+        ],
+        "predicted_box": [
+            0.4393434729427099,
+            0.4925832040607929,
+            0.5925639923661947,
+            0.8271960206329823
+        ],
+        "confidence_threshold_passed": true
+    },
+    {
+        "image_number": 8,
+        "ground_truth_class": "incindiary_grenade",
+        "predicted_class": "incindiary_grenade",
+        "confidence": 0.9986,
+        "ground_truth_box": [
+            0.42656248807907104,
+            0.4555555582046509,
+            0.59375,
+            0.7527777552604675
+        ],
+        "predicted_box": [
+            0.44189108721911907,
+            0.4477785602211952,
+            0.5763041656464338,
+            0.7548963204026222
+        ],
+        "confidence_threshold_passed": true
+    }
+]

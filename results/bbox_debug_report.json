@@ -1,0 +1,442 @@
+[
+    {
+        "image_index": 0,
+        "ground_truth_class": 2,
+        "ground_truth_grid": [
+            4,
+            5
+        ],
+        "best_predicted_grid": [
+            4,
+            5
+        ],
+        "ground_truth_cell_scores": {
+            "objectness": 0.9966860413551331,
+            "correct_class_probability": 0.9998968839645386,
+            "combined_score": 0.9965832829475403,
+            "predicted_class": 2
+        },
+        "best_cell_scores": {
+            "objectness": 0.9966860413551331,
+            "class_confidence": 0.9998968839645386,
+            "combined_score": 0.9965832829475403,
+            "predicted_class": 2
+        },
+        "ground_truth_box": [
+            0.4468750059604645,
+            0.4861111044883728,
+            0.606249988079071,
+            0.8416666388511658
+        ],
+        "box_from_ground_truth_cell": [
+            0.4512866400182247,
+            0.48116664588451385,
+            0.599879901856184,
+            0.8390504270792007
+        ],
+        "iou_from_ground_truth_cell": 0.9136437862987128,
+        "box_from_best_cell": [
+            0.4512866400182247,
+            0.48116664588451385,
+            0.599879901856184,
+            0.8390504270792007
+        ],
+        "iou_from_best_cell": 0.9136437862987128
+    },
+    {
+        "image_index": 1,
+        "ground_truth_class": 2,
+        "ground_truth_grid": [
+            4,
+            5
+        ],
+        "best_predicted_grid": [
+            4,
+            5
+        ],
+        "ground_truth_cell_scores": {
+            "objectness": 0.9990572333335876,
+            "correct_class_probability": 0.9999626874923706,
+            "combined_score": 0.999019980430603,
+            "predicted_class": 2
+        },
+        "best_cell_scores": {
+            "objectness": 0.9990572333335876,
+            "class_confidence": 0.9999626874923706,
+            "combined_score": 0.999019980430603,
+            "predicted_class": 2
+        },
+        "ground_truth_box": [
+            0.39375001192092896,
+            0.550000011920929,
+            0.625,
+            0.8194444179534912
+        ],
+        "box_from_ground_truth_cell": [
+            0.4201458040624857,
+            0.5467603951692581,
+            0.6004706714302301,
+            0.8215844184160233
+        ],
+        "iou_from_ground_truth_cell": 0.7678290469860498,
+        "box_from_best_cell": [
+            0.4201458040624857,
+            0.5467603951692581,
+            0.6004706714302301,
+            0.8215844184160233
+        ],
+        "iou_from_best_cell": 0.7678290469860498
+    },
+    {
+        "image_index": 2,
+        "ground_truth_class": 1,
+        "ground_truth_grid": [
+            4,
+            5
+        ],
+        "best_predicted_grid": [
+            3,
+            5
+        ],
+        "ground_truth_cell_scores": {
+            "objectness": 0.8910823464393616,
+            "correct_class_probability": 0.9999372959136963,
+            "combined_score": 0.891026496887207,
+            "predicted_class": 1
+        },
+        "best_cell_scores": {
+            "objectness": 0.9792786836624146,
+            "class_confidence": 0.9999755620956421,
+            "combined_score": 0.9792547225952148,
+            "predicted_class": 1
+        },
+        "ground_truth_box": [
+            0.3828125,
+            0.5583333373069763,
+            0.621874988079071,
+            0.8722222447395325
+        ],
+        "box_from_ground_truth_cell": [
+            0.388957055285573,
+            0.5593575239181519,
+            0.6327032763510942,
+            0.8810942769050598
+        ],
+        "iou_from_ground_truth_cell": 0.9042358537579721,
+        "box_from_best_cell": [
+            0.36758746951818466,
+            0.5461704209446907,
+            0.6155931577086449,
+            0.8846659734845161
+        ],
+        "iou_from_best_cell": 0.8504043254165934
+    },
+    {
+        "image_index": 3,
+        "ground_truth_class": 0,
+        "ground_truth_grid": [
+            4,
+            4
+        ],
+        "best_predicted_grid": [
+            4,
+            4
+        ],
+        "ground_truth_cell_scores": {
+            "objectness": 0.9997050166130066,
+            "correct_class_probability": 0.9999876022338867,
+            "combined_score": 0.9996926188468933,
+            "predicted_class": 0
+        },
+        "best_cell_scores": {
+            "objectness": 0.9997050166130066,
+            "class_confidence": 0.9999876022338867,
+            "combined_score": 0.9996926188468933,
+            "predicted_class": 0
+        },
+        "ground_truth_box": [
+            0.36406248807907104,
+            0.39722222089767456,
+            0.698437511920929,
+            0.6805555820465088
+        ],
+        "box_from_ground_truth_cell": [
+            0.38405156694352627,
+            0.39868397265672684,
+            0.6695419605821371,
+            0.6675363555550575
+        ],
+        "iou_from_ground_truth_cell": 0.8101656869889955,
+        "box_from_best_cell": [
+            0.38405156694352627,
+            0.39868397265672684,
+            0.6695419605821371,
+            0.6675363555550575
+        ],
+        "iou_from_best_cell": 0.8101656869889955
+    },
+    {
+        "image_index": 4,
+        "ground_truth_class": 2,
+        "ground_truth_grid": [
+            4,
+            5
+        ],
+        "best_predicted_grid": [
+            4,
+            5
+        ],
+        "ground_truth_cell_scores": {
+            "objectness": 0.9987295269966125,
+            "correct_class_probability": 0.9999719858169556,
+            "combined_score": 0.9987015724182129,
+            "predicted_class": 2
+        },
+        "best_cell_scores": {
+            "objectness": 0.9987295269966125,
+            "class_confidence": 0.9999719858169556,
+            "combined_score": 0.9987015724182129,
+            "predicted_class": 2
+        },
+        "ground_truth_box": [
+            0.4515624940395355,
+            0.4888888895511627,
+            0.596875011920929,
+            0.855555534362793
+        ],
+        "box_from_ground_truth_cell": [
+            0.46243515983223915,
+            0.49107710272073746,
+            0.5883953906595707,
+            0.8498629406094551
+        ],
+        "iou_from_ground_truth_cell": 0.84819226445619,
+        "box_from_best_cell": [
+            0.46243515983223915,
+            0.49107710272073746,
+            0.5883953906595707,
+            0.8498629406094551
+        ],
+        "iou_from_best_cell": 0.84819226445619
+    },
+    {
+        "image_index": 5,
+        "ground_truth_class": 2,
+        "ground_truth_grid": [
+            4,
+            5
+        ],
+        "best_predicted_grid": [
+            4,
+            5
+        ],
+        "ground_truth_cell_scores": {
+            "objectness": 0.9900741577148438,
+            "correct_class_probability": 0.9999679327011108,
+            "combined_score": 0.9900423884391785,
+            "predicted_class": 2
+        },
+        "best_cell_scores": {
+            "objectness": 0.9900741577148438,
+            "class_confidence": 0.9999679327011108,
+            "combined_score": 0.9900423884391785,
+            "predicted_class": 2
+        },
+        "ground_truth_box": [
+            0.4203124940395355,
+            0.49166667461395264,
+            0.614062488079071,
+            0.7722222208976746
+        ],
+        "box_from_ground_truth_cell": [
+            0.431815299205482,
+            0.5188013352453709,
+            0.5922112641856074,
+            0.7612757571041584
+        ],
+        "iou_from_ground_truth_cell": 0.7154821687214933,
+        "box_from_best_cell": [
+            0.431815299205482,
+            0.5188013352453709,
+            0.5922112641856074,
+            0.7612757571041584
+        ],
+        "iou_from_best_cell": 0.7154821687214933
+    },
+    {
+        "image_index": 6,
+        "ground_truth_class": 2,
+        "ground_truth_grid": [
+            4,
+            5
+        ],
+        "best_predicted_grid": [
+            4,
+            5
+        ],
+        "ground_truth_cell_scores": {
+            "objectness": 0.9992905855178833,
+            "correct_class_probability": 0.9999887943267822,
+            "combined_score": 0.9992793798446655,
+            "predicted_class": 2
+        },
+        "best_cell_scores": {
+            "objectness": 0.9992905855178833,
+            "class_confidence": 0.9999887943267822,
+            "combined_score": 0.9992793798446655,
+            "predicted_class": 2
+        },
+        "ground_truth_box": [
+            0.42656248807907104,
+            0.49444442987442017,
+            0.620312511920929,
+            0.8222222328186035
+        ],
+        "box_from_ground_truth_cell": [
+            0.4393434654921293,
+            0.4925832264125347,
+            0.5925639849156141,
+            0.8271959833800793
+        ],
+        "iou_from_ground_truth_cell": 0.7779861824869369,
+        "box_from_best_cell": [
+            0.4393434654921293,
+            0.4925832264125347,
+            0.5925639849156141,
+            0.8271959833800793
+        ],
+        "iou_from_best_cell": 0.7779861824869369
+    },
+    {
+        "image_index": 7,
+        "ground_truth_class": 2,
+        "ground_truth_grid": [
+            4,
+            4
+        ],
+        "best_predicted_grid": [
+            4,
+            4
+        ],
+        "ground_truth_cell_scores": {
+            "objectness": 0.9986485838890076,
+            "correct_class_probability": 0.9999662637710571,
+            "combined_score": 0.9986149072647095,
+            "predicted_class": 2
+        },
+        "best_cell_scores": {
+            "objectness": 0.9986485838890076,
+            "class_confidence": 0.9999662637710571,
+            "combined_score": 0.9986149072647095,
+            "predicted_class": 2
+        },
+        "ground_truth_box": [
+            0.42656248807907104,
+            0.4555555582046509,
+            0.59375,
+            0.7527777552604675
+        ],
+        "box_from_ground_truth_cell": [
+            0.441891067661345,
+            0.44777851551771164,
+            0.5763041758909822,
+            0.7548963651061058
+        ],
+        "iou_from_ground_truth_cell": 0.7830073769033359,
+        "box_from_best_cell": [
+            0.441891067661345,
+            0.44777851551771164,
+            0.5763041758909822,
+            0.7548963651061058
+        ],
+        "iou_from_best_cell": 0.7830073769033359
+    },
+    {
+        "image_index": 8,
+        "ground_truth_class": 2,
+        "ground_truth_grid": [
+            4,
+            5
+        ],
+        "best_predicted_grid": [
+            4,
+            5
+        ],
+        "ground_truth_cell_scores": {
+            "objectness": 0.9964035749435425,
+            "correct_class_probability": 0.9999109506607056,
+            "combined_score": 0.9963148236274719,
+            "predicted_class": 2
+        },
+        "best_cell_scores": {
+            "objectness": 0.9964035749435425,
+            "class_confidence": 0.9999109506607056,
+            "combined_score": 0.9963148236274719,
+            "predicted_class": 2
+        },
+        "ground_truth_box": [
+            0.390625,
+            0.5444444417953491,
+            0.620312511920929,
+            0.8194444179534912
+        ],
+        "box_from_ground_truth_cell": [
+            0.41839303635060787,
+            0.5401792488992214,
+            0.6119327899068594,
+            0.8215288482606411
+        ],
+        "iou_from_ground_truth_cell": 0.8265410323782806,
+        "box_from_best_cell": [
+            0.41839303635060787,
+            0.5401792488992214,
+            0.6119327899068594,
+            0.8215288482606411
+        ],
+        "iou_from_best_cell": 0.8265410323782806
+    },
+    {
+        "image_index": 9,
+        "ground_truth_class": 1,
+        "ground_truth_grid": [
+            3,
+            5
+        ],
+        "best_predicted_grid": [
+            3,
+            5
+        ],
+        "ground_truth_cell_scores": {
+            "objectness": 0.9918389916419983,
+            "correct_class_probability": 0.9999806880950928,
+            "combined_score": 0.9918198585510254,
+            "predicted_class": 1
+        },
+        "best_cell_scores": {
+            "objectness": 0.9918389916419983,
+            "class_confidence": 0.9999806880950928,
+            "combined_score": 0.9918198585510254,
+            "predicted_class": 1
+        },
+        "ground_truth_box": [
+            0.2750000059604645,
+            0.6583333611488342,
+            0.6578124761581421,
+            0.8277778029441833
+        ],
+        "box_from_ground_truth_cell": [
+            0.2863930016756058,
+            0.6526652500033379,
+            0.6337217837572098,
+            0.8233777359127998
+        ],
+        "iou_from_ground_truth_cell": 0.8577152141631175,
+        "box_from_best_cell": [
+            0.2863930016756058,
+            0.6526652500033379,
+            0.6337217837572098,
+            0.8233777359127998
+        ],
+        "iou_from_best_cell": 0.8577152141631175
+    }
+]
